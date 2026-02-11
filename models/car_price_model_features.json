@@ -1,0 +1,23 @@
+{
+  "feature_names": [
+    "id",
+    "brand",
+    "model",
+    "model_year",
+    "milage",
+    "fuel_type",
+    "engine",
+    "transmission",
+    "ext_col",
+    "int_col",
+    "accident",
+    "clean_title",
+    "cylinder_count",
+    "is_luxury",
+    "vehicle_age",
+    "accident_score"
+  ],
+  "target_column": "price",
+  "saved_date": "2026-02-10T12:48:54.393142",
+  "num_samples": 16
+}

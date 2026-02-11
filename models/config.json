@@ -1,0 +1,44 @@
+{
+  "model": {
+    "model_type": "xgboost",
+    "random_state": 42,
+    "test_size": 0.2,
+    "val_size": 0.2
+  },
+  "features": {
+    "target_column": "price",
+    "id_column": "id",
+    "current_year": 2025,
+    "luxury_brands": [
+      "Genesis",
+      "Mercedes-Benz",
+      "Lincoln"
+    ],
+    "desirable_ext_colors": [
+      "Black",
+      "Silver",
+      "White"
+    ],
+    "desirable_int_colors": [
+      "Black",
+      "Beige"
+    ],
+    "high_missing_threshold": 10.0
+  },
+  "preprocessing": {
+    "numerical_imputer_strategy": "mean",
+    "categorical_imputer_strategy": "most_frequent",
+    "knn_neighbors": 15,
+    "high_cardinality_threshold": 10,
+    "use_target_encoding": true,
+    "outlier_contamination": 0.1
+  },
+  "paths": {
+    "train_data_path": "data/train.csv",
+    "test_data_path": "data/test.csv",
+    "model_save_path": "models/car_price_model.pkl",
+    "preprocessor_save_path": "models/preprocessor.pkl",
+    "config_save_path": "models/config.json",
+    "feature_names_path": "models/car_price_model_features.json"
+  }
+}
